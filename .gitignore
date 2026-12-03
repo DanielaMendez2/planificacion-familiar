@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+PDF/
+Datos/
+*.db
+*.db-*
+*.sqlite*
+*.pdf
+*.exe
+.env
+*.log
