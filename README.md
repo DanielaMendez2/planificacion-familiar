@@ -123,22 +123,3 @@ python -m pip install -r requirements.txt
 python main.py
 ```
 
-## Versión de demostración
-
-Esta versión ha sido adaptada para fines de demostración y presentación profesional.
-
-Los nombres, códigos y responsables predeterminados son ficticios. El sistema genera una base de datos independiente de cualquier entorno institucional.
-
-La contraseña de administración de responsables es `demo-local`, destinada exclusivamente a pruebas y demostraciones.
-
-No se incluyen registros clínicos reales. El sistema debe utilizarse únicamente con datos ficticios. La distribución pública del código y los formatos está sujeta a la autorización correspondiente.
-
-## Autora
-
-**Daniela Abigail Méndez Rodríguez**
-
-Ingeniería en Sistemas y Redes Informáticas
-
-Universidad Gerardo Barrios | El Salvador
-
-[Perfil de GitHub](https://github.com/DanielaMendez2)
